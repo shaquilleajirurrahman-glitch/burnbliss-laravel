@@ -1,0 +1,11 @@
+# Blueprint Render: New + > Blueprint, pilih repository ini.
+services:
+  - type: web
+    name: burnbliss
+    runtime: docker
+    plan: free
+    healthCheckPath: /up
+    envVars:
+      # Buat dengan: php artisan key:generate --show  (isi nilainya di dashboard Render)
+      - key: APP_KEY
+        sync: false
